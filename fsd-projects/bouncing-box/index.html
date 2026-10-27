@@ -70,6 +70,9 @@
       //////////////////////////////////////////////////////////////////
 
       // TODO 2 - Variable declarations
+      var positionX = 0;
+      var points = 0;
+      var speed = 10;
 
 
 
@@ -82,8 +85,13 @@
        */
       function update() {
         moveBoxTo(boardWidth);
-
-
+positionX += speed;
+moveBoxTo(positionX)
+if(positionX > boardWidth){
+  speed  *= -1;
+}if(positionX < 0){
+  speed *= -1;
+}
 
       }
 
@@ -95,9 +103,9 @@
        * - move the box to the left side of the screen.
        */
       function handleBoxClick() {
-
-
-
+positionX = 0;
+points += 1;
+changeBoxText(points);
 
       }
 
