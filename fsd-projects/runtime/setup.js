@@ -33,7 +33,7 @@ const gravity = 0.5; // how much is subtracted from speedY each frame
 const playerJumpStrength = 12; // this is subtracted from the speedY each jump
 
 const projectileSpeed = 8; // the speed of projectiles
-const projectileDamage = 1; // how much damage a projectile does to an enemy
+const projectileDamage = 10; // how much damage a projectile does to an enemy
 const projectileBaseSize = 20; // starting width and height of projectiles (does not actually need to be betweenthe min and max if students want the projectile to start bigger or smaller)
 const projectileMinSize = 15; // minimum width and height of projectiles
 const projectileMaxSize = 35; // maximum width and height of projectiles
